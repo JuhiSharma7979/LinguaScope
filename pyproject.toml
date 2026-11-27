@@ -1,0 +1,18 @@
+[project]
+name = "linguascope-pro"
+version = "2.0.0"
+description = "Offline language identification, code-switch analysis and language conversion"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "scikit-learn==1.8.*", "pandas", "joblib", "pycountry", "indic-transliteration"]
+
+[project.optional-dependencies]
+app = ["streamlit", "matplotlib"]
+translate = ["deep-translator"]
+compare = ["fasttext-wheel", "tensorflow-cpu", "sacrebleu"]
+
+[project.scripts]
+linguascope = "linguascope_cli:main"
+
+[tool.setuptools]
+py-modules = ["linguascope", "linguascope_cli", "api_server", "languages", "lid_model", "lid_data",
+              "codemix", "codemix_models", "hinglish", "translator"]

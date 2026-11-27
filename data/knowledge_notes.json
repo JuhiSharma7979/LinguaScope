@@ -1,0 +1,16 @@
+[
+    {
+        "id": "20261123160856082228",
+        "title": "read book",
+        "category": "College Notes",
+        "content": "Reading books is a great daily habit that builds knowledge and imagination. It improves vocabulary and strengthens focus over time. Even twenty minutes of reading each day can calm a busy mind. Books can take you to new places and introduce different viewpoints. Making time to read helps you learn something new every single day",
+        "created_at": "2026-11-23 16:08"
+    },
+    {
+        "id": "20261123160721178581",
+        "title": "Machine Learning",
+        "category": "Programming",
+        "content": "Machine learning allows computers\nto learn patterns from data",
+        "created_at": "2026-11-23 16:07"
+    }
+]

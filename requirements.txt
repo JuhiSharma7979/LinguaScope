@@ -1,0 +1,22 @@
+streamlit>=1.30
+pandas
+numpy
+scipy
+scikit-learn==1.8.*   # the saved models were trained with 1.8; other versions may fail to load them (rebuild with train.py and codemix_models.py)
+matplotlib
+joblib
+pytest
+pycountry
+indic-transliteration
+# --- only needed to re-run evaluate.py / diagrams / report ---
+sacrebleu
+langdetect
+langid
+lingua-language-detector
+graphviz          # also needs the Graphviz program: https://graphviz.org/download/
+python-docx
+python-pptx
+# --- optional: translate sentences that are not in the offline memory ---
+# deep-translator      (online engine)
+# argostranslate       (offline neural engine, models downloaded once)
+# sentence-transformers  (multilingual meaning comparison, large download)

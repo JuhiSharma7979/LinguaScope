@@ -1,0 +1,81 @@
+{
+  "accuracy": 0.8461538461538461,
+  "cross_validation_mean": 0.9665505226480835,
+  "cross_validation_std": 0.03560453567388362,
+  "training_samples": 156,
+  "testing_samples": 52,
+  "total_samples": 208,
+  "languages": [
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Portuguese",
+    "Spanish"
+  ],
+  "classification_report": {
+    "Dutch": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 6.0
+    },
+    "English": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "French": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.8571428571428571,
+      "support": 7.0
+    },
+    "German": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 7.0
+    },
+    "Hindi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 7.0
+    },
+    "Italian": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1-score": 0.75,
+      "support": 6.0
+    },
+    "Portuguese": {
+      "precision": 0.8,
+      "recall": 0.5714285714285714,
+      "f1-score": 0.6666666666666666,
+      "support": 7.0
+    },
+    "Spanish": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 6.0
+    },
+    "accuracy": 0.8461538461538461,
+    "macro avg": {
+      "precision": 0.8654761904761905,
+      "recall": 0.8452380952380952,
+      "f1-score": 0.8425595238095238,
+      "support": 52.0
+    },
+    "weighted avg": {
+      "precision": 0.8692307692307693,
+      "recall": 0.8461538461538461,
+      "f1-score": 0.8455128205128205,
+      "support": 52.0
+    }
+  }
+}
